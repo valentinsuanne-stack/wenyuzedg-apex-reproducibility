@@ -1,0 +1,9 @@
+model_catalog_json = '<USERPROFILE>\.codex\custom-models.json'
+model = "wenyu-codex-5.5-apex"
+model_reasoning_effort = "xhigh"
+
+[model_providers.openai-compatible]
+name = "OpenAI Compatible Relay"
+base_url = "<OPENAI_COMPATIBLE_BASE_URL>"
+api_key_env_var = "OPENAI_API_KEY"
+

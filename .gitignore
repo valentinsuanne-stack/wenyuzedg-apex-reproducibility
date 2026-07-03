@@ -1,0 +1,45 @@
+# Secrets and local state
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*token*
+*secret*
+*apikey*
+*api-key*
+
+# Runtime data
+logs/
+runtime-data/
+.wenyu/
+*.log
+
+# Private research data
+papers_pdf/
+papers_text/
+*.mat
+*.fig
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.parquet
+*.sqlite
+*.db
+
+# Binaries and archives
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar
+*.gz
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

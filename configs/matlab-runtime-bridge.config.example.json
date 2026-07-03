@@ -1,0 +1,14 @@
+{
+  "matlabExecutable": "<MATLAB_BIN>\\matlab.exe",
+  "workingDirectory": "<WORKSPACE_ROOT>",
+  "runtimeDataDirectory": "<WORKSPACE_ROOT>\\.wenyu\\runtime",
+  "logsDirectory": "<WORKSPACE_ROOT>\\logs\\matlab-runtime-bridge",
+  "maxPreviewElements": 100,
+  "maxPreviewBytes": 65536,
+  "maxExecutionSeconds": 300,
+  "enableExecution": false,
+  "defaultFigureFormat": "png",
+  "exportFigureFormats": ["png", "pdf"],
+  "logLevel": "info"
+}
+

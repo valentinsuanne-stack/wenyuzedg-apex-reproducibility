@@ -1,0 +1,13 @@
+{
+  "models": [
+    {
+      "slug": "wenyu-codex-5.5-apex",
+      "display_name": "Wenyu Codex 5.5 Apex",
+      "description": "WenyuZedG safe apex research/coding instruction layer over a configurable upstream model.",
+      "supported_in_api": true,
+      "default_reasoning_level": "xhigh",
+      "base_instructions": "<BASE_MODEL_INSTRUCTIONS>\\n\\n<SAFE_WENYU_APEX_OVERLAY>"
+    }
+  ]
+}
+

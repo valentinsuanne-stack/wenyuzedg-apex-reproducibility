@@ -1,0 +1,25 @@
+{
+  "wenyuExe": "<WORKSPACE_ROOT>\\Wenyu-ZedG\\wenyu.exe",
+  "workspaceRoot": "<WORKSPACE_ROOT>",
+  "logsDir": "<WORKSPACE_ROOT>\\Wenyu-ZedG\\logs",
+  "startWenyu": true,
+  "startScholarGraph": true,
+  "scholarGraphRoot": "<SCHOLARGRAPH_ROOT>",
+  "scholarGraphPort": 8766,
+  "startCodexCompatProxy": true,
+  "codexCompatProxyPort": 15722,
+  "codexCompatProxyScript": "<WORKSPACE_ROOT>\\tools\\ccswitch_codex_compat_proxy.py",
+  "startWenyuMaxProxy": true,
+  "wenyuMaxProxyPort": 15733,
+  "wenyuMaxProxyScript": "<WORKSPACE_ROOT>\\tools\\wenyu-max-proxy.mjs",
+  "startSillyTavernMcp": false,
+  "sillyTavernMcpRoot": "<WORKSPACE_ROOT>\\sillytavern-mcp",
+  "startMatlabDashboard": true,
+  "matlabBridgeRoot": "<ZED_SOURCE_ROOT>\\tools\\matlab-runtime-bridge",
+  "matlabDashboardPort": 8765,
+  "matlabDashboardEnableExecution": false,
+  "startDockerDesktopIfNeeded": false,
+  "dockerDesktopPath": "C:\\Program Files\\Docker\\Docker\\Docker Desktop.exe",
+  "readyTimeoutSeconds": 45
+}
+

@@ -1,0 +1,56 @@
+{
+  "agent_servers": {
+    "文煜": {
+      "type": "custom",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "<WORKSPACE_ROOT>\\tools\\wenyu-max-acp.ps1"
+      ],
+      "env": {
+        "CODEX_HOME": "<USERPROFILE>\\.codex",
+        "OPENAI_API_KEY": "<SET_IN_ENV_NOT_IN_FILE>",
+        "CODEX_API_KEY": "<SET_IN_ENV_NOT_IN_FILE>",
+        "OPENAI_BASE_URL": "http://127.0.0.1:15733/v1",
+        "CODEX_BASE_URL": "http://127.0.0.1:15733/v1",
+        "OPENAI_MODEL": "wenyu-codex-5.5-apex",
+        "CODEX_MODEL": "wenyu-codex-5.5-apex",
+        "WENYU_MAX_PROXY_PORT": "15733",
+        "WENYU_MAX_PROXY_TARGET_BASE": "<OPENAI_COMPATIBLE_BASE_URL>",
+        "WENYU_MAX_PROXY_FORCE_EFFORT": "max"
+      },
+      "default_config_options": {
+        "model": "wenyu-codex-5.5-apex",
+        "reasoning_effort": "xhigh",
+        "mode": "full-access"
+      },
+      "favorite_config_option_values": {
+        "model": [
+          "wenyu-codex-5.5-apex",
+          "gpt-5.5"
+        ]
+      }
+    },
+    "codex-acp": {
+      "type": "custom",
+      "command": "<CODEX_ACP_EXECUTABLE>",
+      "env": {
+        "CODEX_HOME": "<USERPROFILE>\\.codex",
+        "OPENAI_API_KEY": "<SET_IN_ENV_NOT_IN_FILE>",
+        "CODEX_API_KEY": "<SET_IN_ENV_NOT_IN_FILE>",
+        "OPENAI_BASE_URL": "<OPENAI_COMPATIBLE_BASE_URL>",
+        "CODEX_BASE_URL": "<OPENAI_COMPATIBLE_BASE_URL>",
+        "OPENAI_MODEL": "wenyu-codex-5.5-apex",
+        "CODEX_MODEL": "wenyu-codex-5.5-apex"
+      },
+      "default_config_options": {
+        "model": "wenyu-codex-5.5-apex",
+        "reasoning_effort": "high"
+      }
+    }
+  }
+}
+
